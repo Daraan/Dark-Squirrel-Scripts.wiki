@@ -1,1 +1,1 @@
-Welcome to the Dark-Squirrel-Scripts wiki!
+The DScript comes with a range of some global base functions so they are not tied to a script class and can be used everywhere inside your script.
