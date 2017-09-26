@@ -57,13 +57,12 @@ If there are other data you want to store but for example some are optional you 
 Now if you use KeyValue=true the array will look like this [key,value,key2,value2] and you can search and find your values like this:
 Code:
      
-> local array=DGetTimerData(message().data,true)
-> local key = array.find(-->Your Key<--);
-> loval value =0
-
-> if (key!=null)
->     {value =array[key+1]}
->      
+    local array=DGetTimerData(message().data,true)
+    local key = array.find(-->Your Key<--);
+    local value =0
+    if (key!=null)
+         {value =array[key+1]}
+    
 
 
 Take a look at the DDrunkPlayerTrap script how I made use of that.
