@@ -60,9 +60,9 @@ Code:
     local array=DGetTimerData(message().data,true)
     local key = array.find(-->Your Key<--);
     local value =0
+    
     if (key!=null)
          {value =array[key+1]}
     
-
 
 Take a look at the DDrunkPlayerTrap script how I made use of that.
